@@ -234,7 +234,7 @@ function App() {
       <footer className="footer">
         <div className="container">
           <div className="footer-content">
-            <p>&copy; 2024 Erwin Agcanas Portfolio. All rights reserved.</p>
+            <p>&copy; 2025 Erwin Agcanas Portfolio. All rights reserved.</p>
             <div className="footer-social">
               <a href="https://github.com/erwinagcanas4205" target="_blank" rel="noopener noreferrer">
                 <i className="fab fa-github"></i>
